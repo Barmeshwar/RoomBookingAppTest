@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37824.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBookingApp.Core.Tests", "RoomBookingApp.Core.Tests.csproj", "{30B981B6-2864-492A-8EE3-39B791E41D6E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBookingApp.Core", "..\RoomBookingApp.Core\RoomBookingApp.Core.csproj", "{C36FA830-E2CF-4F52-84DA-CEE5FC92E453}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBookingApp.Domain", "..\RoomBookingApp.Domain\RoomBookingApp.Domain.csproj", "{E52EE819-BF3A-4815-9EBF-46AA98937C5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBookingApp.Persistence", "..\RoomBookingApp.Persistence\RoomBookingApp.Persistence.csproj", "{490D2734-49F2-4609-8D08-2DBCB6E399BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBookingApp.Persistence.Tests", "..\RoomBookingApp.Persistence.Tests\RoomBookingApp.Persistence.Tests.csproj", "{CFECCB85-F1A8-40B6-9400-9EF9875A4F9B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBookingApp.Api", "..\RoomBookingApp.Api\RoomBookingApp.Api.csproj", "{D90A7052-2123-4C47-A041-4F286EA272B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBookingApp.Api.Tests", "..\RoomBookingApp.Api.Tests\RoomBookingApp.Api.Tests.csproj", "{08B9A700-EB12-4C83-999D-7859CD4687AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{30B981B6-2864-492A-8EE3-39B791E41D6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30B981B6-2864-492A-8EE3-39B791E41D6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30B981B6-2864-492A-8EE3-39B791E41D6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30B981B6-2864-492A-8EE3-39B791E41D6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C36FA830-E2CF-4F52-84DA-CEE5FC92E453}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C36FA830-E2CF-4F52-84DA-CEE5FC92E453}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C36FA830-E2CF-4F52-84DA-CEE5FC92E453}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C36FA830-E2CF-4F52-84DA-CEE5FC92E453}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E52EE819-BF3A-4815-9EBF-46AA98937C5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E52EE819-BF3A-4815-9EBF-46AA98937C5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E52EE819-BF3A-4815-9EBF-46AA98937C5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E52EE819-BF3A-4815-9EBF-46AA98937C5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{490D2734-49F2-4609-8D08-2DBCB6E399BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{490D2734-49F2-4609-8D08-2DBCB6E399BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{490D2734-49F2-4609-8D08-2DBCB6E399BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{490D2734-49F2-4609-8D08-2DBCB6E399BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFECCB85-F1A8-40B6-9400-9EF9875A4F9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFECCB85-F1A8-40B6-9400-9EF9875A4F9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFECCB85-F1A8-40B6-9400-9EF9875A4F9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFECCB85-F1A8-40B6-9400-9EF9875A4F9B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D90A7052-2123-4C47-A041-4F286EA272B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D90A7052-2123-4C47-A041-4F286EA272B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D90A7052-2123-4C47-A041-4F286EA272B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D90A7052-2123-4C47-A041-4F286EA272B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08B9A700-EB12-4C83-999D-7859CD4687AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08B9A700-EB12-4C83-999D-7859CD4687AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08B9A700-EB12-4C83-999D-7859CD4687AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08B9A700-EB12-4C83-999D-7859CD4687AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F83547EC-EAD1-4BC4-ABC2-24AE082E01E1}
+	EndGlobalSection
+EndGlobal
